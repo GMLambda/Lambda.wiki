@@ -1,4 +1,4 @@
-## Common Lambda server settings
+## Common server settings
 
 ### lambda_max_respawn_timeout \<seconds\>
 Allows to control the maximum amount of time before the player can respawn, keep in mind that respawn times are scaled by the amount of players alive.
