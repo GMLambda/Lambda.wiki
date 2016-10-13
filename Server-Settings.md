@@ -1,7 +1,7 @@
 ## Common server settings
 
 ### lambda_gametype \<string\>
-This controls the current gametype, currently only \"hl2\" is supported, we plan on supporting ep1 and ep2.
+This controls the current gametype, currently only "hl2" is supported, we plan on supporting ep1 and ep2.
 
 ### lambda_max_respawn_timeout \<seconds\>
 Allows to control the maximum amount of time before the player can respawn, keep in mind that respawn times are scaled by the amount of players alive.
