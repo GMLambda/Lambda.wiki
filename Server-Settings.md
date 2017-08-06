@@ -13,5 +13,5 @@ Specifies the time before the round restarts when all players are dead. The valu
 This is the timeout value before a changelevel is forced when the first player enters the changelevel trigger.
 
 ### lambda_pickup_delay \<seconds\>
-Controls the delay before a player can pickup some object. This cvar blocks players using objects to fly around.
+Controls the delay before a player can pickup some object. This cvar blocks players using objects to fly around. If you want to remove the limit set it to 0.
 
