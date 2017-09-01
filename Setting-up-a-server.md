@@ -4,7 +4,7 @@ This is going to take you step by step on how to install Lambda on your server.
 
 **1.** Get the gamemode files. Theres a couple of ways of obtaining the gamemode files. You can either download it from the [Steam Workshop](http://steamcommunity.com/sharedfiles/filedetails/?id=780244493), [Github (.zip)](https://github.com/ZehMatt/Lambda/archive/master.zip), or by cloning the repository.
 
-**2.** Navigate to the Garry's Mod directory on your PC and drop the "Lambda" folder in the gamemodes folder.. If you used the Steam Workshop to download the gamemode, it will do that for you.
+**2.** Navigate to the Garry's Mod directory on your PC and drop the "Lambda" folder in the gamemodes folder. If you used the Steam Workshop to download the gamemode, it will do that for you.
 
 If you want to set up a local / P2P server then follow step 3. For setting up a dedicated server, skip to step 4.
 
