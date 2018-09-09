@@ -1,1 +1,1 @@
-Welcome to the Lambda wiki!
+Welcome to the Lambda wiki
