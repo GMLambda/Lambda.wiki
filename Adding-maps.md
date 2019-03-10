@@ -1,4 +1,3 @@
-## Modifying the map list.
 Lambda will get the map list by default from the gametype however you can still manipulate the list via the hook 'LambdaInitializeMapList' which is called when Lambda is initialized and/or the gametype changes.
 
 ## Examples
