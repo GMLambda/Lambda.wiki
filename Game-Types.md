@@ -45,3 +45,8 @@ Game type provides us with some hooks to work with.
 | `GetDifficultyData()` | Return difficulty metrics |
 | `InitSettings()` | Initialize gametype settings |
 | `GetScoreboardInfo()` | Set gametype defined information to show on scoreboard |
+
+### Examples & Setting up
+Official gametypes are located in `Lambda/gamemode/gametypes` along with it's mapscripts as can be seen [here.](https://github.com/ZehMatt/Lambda/tree/develop/gamemode/gametypes)
+
+Custom created gametypes can be added through addons. [Here](https://github.com/ZehMatt/Lambda/files/4014160/CosmonautLambdaAddon.zip) is an example addon setup for a gametype. 
