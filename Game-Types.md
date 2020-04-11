@@ -21,23 +21,27 @@ A game type typically describes a list of maps in which order the maps are playe
 | `CampaignNames` | A list of campaign titles (table) |
 
 
+
 ### Functions/Hooks
 Game type provides us with some hooks to work with.
 
-
-
 | Name          | Description   |
 | ------------- |:-------------:|
-| `GetPlayerRespawnTime`          | The name of the gametype (string) |
-| `ShouldRestartRound`          | The gametype that this one is based off (string) |
-| `PlayerCanPickupWeapon(ply, wep)`     | Mapscript data (table) |
-| `PlayerCanPickupItem(ply, item)`       | A table with the all map names & in order (table) |
-| `GetWeaponRespawnTime` | What entity class is used for spawning players (string) |
-| `GetItemRespawnTime` | Allow use of checkpoints (boolean) |
+| `GetPlayerRespawnTime()`          | Returns the player respawn time set by gametype setting |
+| `ShouldRestartRound()`          | If the gametype should restart the round |
+| `PlayerCanPickupWeapon(ply, wep)`     | [GM:PlayerCanPickupWeapon](https://wiki.facepunch.com/gmod/GM:PlayerCanPickupWeapon) |
+| `PlayerCanPickupItem(ply, item)`       | [GM:PlayerCanPickupItem](https://wiki.facepunch.com/gmod/GM:PlayerCanPickupItem) |
+| `GetWeaponRespawnTime()` | Returns the weapon respawn time set by gametype setting |
+| `GetItemRespawnTime()` | Returns the item respawn time set by gametype setting |
 | `ShouldRespawnWeapon(ent)` | Gametype will wait for all players to load (boolean) |
-| `PlayerDeath(ply, inflictor, attacker)` | A list of enemy NPCs (table) |
-| `PlayerShouldTakeDamage(ply, attacker, inflictor)` | A list of important NPC names (table) |
-| `CanPlayerSpawn(ply, spawn)` | A list of important NPC classes (table) |
-| `ShouldRespawnItem` | A list of settings available in the gametype (table) |
-| `CampaignNames` | A list of campaign titles (table) |
-| `CampaignNames` | A list of campaign titles (table) |
+| `PlayerDeath(ply, inflictor, attacker)` | [GM:PlayerDeath](https://wiki.facepunch.com/gmod/GM:PlayerDeath) |
+| `PlayerShouldTakeDamage(ply, attacker, inflictor)` | [GM:PlayerShouldTakeDamage](https://wiki.facepunch.com/gmod/GM:PlayerShouldTakeDamage) |
+| `CanPlayerSpawn(ply, spawn)` | Return if player can spawn |
+| `ShouldRespawnItem(ent)` | Returns if gametype should repawn an item |
+| `GetPlayerLoadout()` | Return a table of a players loadout |
+| `LoadMapScript(path, name)` | Loads the mapscript |
+| `AllowPlayerTracking()` | See other players through walls |
+| `IsPlayerEnemy(ply1, ply2)` | Is a player enemy to a player |
+| `GetDifficultyData()` | Return difficulty metrics |
+| `InitSettings()` | Initialize gametype settings |
+| `GetScoreboardInfo()` | Set gametype defined information to show on scoreboard |
