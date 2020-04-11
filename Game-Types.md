@@ -18,8 +18,9 @@ A game type typically describes a list of maps in which order the maps are playe
 | `ImportantPlayerNPCNames` | A list of important NPC names (table) |
 | `ImportantPlayerNPCClasses` | A list of important NPC classes (table) |
 | `Settings` | A list of settings available in the gametype (table) |
-| `CampaignNames` | A list of campaign titles (table) |
+| * `CampaignNames` | A list of campaign titles (table) |
 
+_*Not included in gametype_base_
 
 
 ### Functions/Hooks
