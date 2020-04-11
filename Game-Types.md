@@ -7,13 +7,13 @@ A game type typically describes a list of maps in which order the maps are playe
 
 | Name          | Description   |
 | ------------- |:-------------:|
-| `Name`          | The name of the gametype (string) |
-| `Base`          | The gametype that this one is based off (string) |
+| `Name`          | Gametype name (string) |
+| `Base`          | Base gametype (string) |
 | `MapScript`     | Mapscript data (table) |
-| `MapList`       | A table with the all map names & in order (table) |
-| `PlayerSpawnClass` | What entity class is used for spawning players (string) |
-| `UsingCheckpoints` | Allow use of checkpoints (boolean) |
-| `WaitForPlayers` | Gametype will wait for all players to load (boolean) |
+| `MapList`       | A table with the gametype maplist (table) |
+| `PlayerSpawnClass` | Entity class for spawning players (string) |
+| `UsingCheckpoints` | Checkpoint based gametype (boolean) |
+| `WaitForPlayers` | Game starts when everyone is fully joined (boolean) |
 | `ClassesEnemyNPC` | A list of enemy NPCs (table) |
 | `ImportantPlayerNPCNames` | A list of important NPC names (table) |
 | `ImportantPlayerNPCClasses` | A list of important NPC classes (table) |
