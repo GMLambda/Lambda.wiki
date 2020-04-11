@@ -5,11 +5,6 @@ Have you ever wanted to play the Half-Life 2 series with your friends online? Th
 ## Wiki Pages
 * [Game Types](https://github.com/ZehMatt/Lambda/wiki/Game-Types)
 
-## Servers
-Half-Life 2 - 94.23.170.2:27016 
-
-Half-Life 2: Deathmatch - 94.23.170.2:27015
-
 ## Features
 - Level scenes reworked with checkpoints to be multiplayer friendly, players won't be forcibly teleported
 - Full player and object transitioning between levels
