@@ -29,17 +29,17 @@ Game type provides us with some hooks to work with.
 | Name          | Description   |
 | ------------- |:-------------:|
 | `GetPlayerRespawnTime()`          | Returns the player respawn time set by gametype setting |
-| `ShouldRestartRound()`          | If the gametype should restart the round |
+| `ShouldRestartRound()`          | If the game should restart the round |
 | `PlayerCanPickupWeapon(ply, wep)`     | [GM:PlayerCanPickupWeapon](https://wiki.facepunch.com/gmod/GM:PlayerCanPickupWeapon) |
 | `PlayerCanPickupItem(ply, item)`       | [GM:PlayerCanPickupItem](https://wiki.facepunch.com/gmod/GM:PlayerCanPickupItem) |
-| `GetWeaponRespawnTime()` | Returns the weapon respawn time set by gametype setting |
-| `GetItemRespawnTime()` | Returns the item respawn time set by gametype setting |
-| `ShouldRespawnWeapon(ent)` | Gametype will wait for all players to load (boolean) |
+| `GetWeaponRespawnTime()` | Returns the weapon respawn time setting |
+| `GetItemRespawnTime()` | Returns the item respawn time set by setting |
+| `ShouldRespawnWeapon(ent)` | If the game should respawn a weapon  |
 | `PlayerDeath(ply, inflictor, attacker)` | [GM:PlayerDeath](https://wiki.facepunch.com/gmod/GM:PlayerDeath) |
 | `PlayerShouldTakeDamage(ply, attacker, inflictor)` | [GM:PlayerShouldTakeDamage](https://wiki.facepunch.com/gmod/GM:PlayerShouldTakeDamage) |
 | `CanPlayerSpawn(ply, spawn)` | Return if player can spawn |
-| `ShouldRespawnItem(ent)` | Returns if gametype should repawn an item |
-| `GetPlayerLoadout()` | Return a table of a players loadout |
+| `ShouldRespawnItem(ent)` | If the game should repawn an item |
+| `GetPlayerLoadout()` | Gets the players loadout |
 | `LoadMapScript(path, name)` | Loads the mapscript |
 | `AllowPlayerTracking()` | See other players through walls |
 | `IsPlayerEnemy(ply1, ply2)` | Is a player enemy to a player |
