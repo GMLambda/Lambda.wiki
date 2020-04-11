@@ -2,7 +2,9 @@
 
 Have you ever wanted to play the Half-Life 2 series with your friends online? Then Lambda is exactly what you are looking for. Lambda aims to provide seamless multiplayer support for the Half-Life 2 campaign maps, as well as user-created campaigns.
 
-## Wiki Pages
+
+***
+
 * [Game Types](https://github.com/ZehMatt/Lambda/wiki/Game-Types)
 
 ## Features
