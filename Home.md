@@ -31,7 +31,7 @@ Half-Life 2
 - Fully supported.
 
 Half-Life 2: Episode 1
-- In development.
+- Fully supported.
 
 Half-Life 2: Episode 2
 - Planned 
